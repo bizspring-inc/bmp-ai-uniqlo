@@ -5,11 +5,11 @@
   "rewrites": [
     {
       "source": "/content/:slug",
-      "destination": "https://nntuztaehnywdbttrajy.supabase.co/functions/v1/geobh-content-page?slug=uniqlo&content=:slug"
+      "destination": "/api/content?content=:slug"
     },
     {
       "source": "/content",
-      "destination": "https://nntuztaehnywdbttrajy.supabase.co/functions/v1/geobh-content-page?slug=uniqlo"
+      "destination": "/api/content"
     },
     {
       "source": "/",
